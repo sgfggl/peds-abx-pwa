@@ -1,0 +1,21 @@
+{
+  "name": "儿童抗感染用药速查",
+  "short_name": "儿童抗菌速查",
+  "description": "面向儿科门诊、病房及 NICU/PICU 的手机优先儿童抗感染剂量计算与病原体推荐 PWA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f6f8",
+  "theme_color": "#0284c7",
+  "lang": "zh-CN",
+  "categories": ["medical", "reference", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
