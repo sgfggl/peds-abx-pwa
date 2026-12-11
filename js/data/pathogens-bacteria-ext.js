@@ -251,7 +251,7 @@ export const BACTERIA_EXT = [
     firstLine: '【L1 说明书 / L2 热病】① **膈下/腹腔及脑脓肿厌氧菌（脆弱拟杆菌）**：首选**【甲硝唑】**（常联用头孢曲松/头孢吡肟）、或单药广谱【哌拉西林他唑巴坦】/【美罗培南】；② **膈上/口腔颈部及 Lemierre 综合征**：首选【氨苄西林舒巴坦】、【阿莫西林克拉维酸钾】或【头孢曲松 + 甲硝唑】；③ **放线菌病**：长疗程高剂量【青霉素 G】/【阿莫西林】。',
     alternatives: '青霉素过敏可选【克林霉素】（注意脆弱拟杆菌对克林霉素耐药率已较高，腹腔感染首选甲硝唑）。',
     pitfalls: '🚨 青少年咽痛后持续高热、单侧颈痛肿胀伴肺多发结节空洞 → 高度警惕**坏死梭杆菌所致 Lemierre 综合征**，必须覆盖产酶厌氧菌！',
-    drugIds: ['metronidazole', 'piperacillin-tazobactam', 'meropenem', 'ampicillin-sulbactam', 'amox-clav', 'clindamycin', 'penicillin-g'],
+    drugIds: ['metronidazole', 'cefmetazole', 'cefoxitin', 'latamoxef', 'piperacillin-tazobactam', 'meropenem', 'ampicillin-sulbactam', 'amox-clav', 'clindamycin', 'penicillin-g'],
     references: ['Sanford Guide 热病(第54版)', 'IDSA 复杂腹腔感染指南']
   },
   {

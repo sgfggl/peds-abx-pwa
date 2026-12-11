@@ -381,5 +381,132 @@ export const MACROLIDES_AND_GRAM_POS = [
     administration: '静滴速度 ≤30 mg/min（单次滴注 ≥30–60 min，严禁静推致心脏骤停！）；不穿透脑脊液，禁用于脑膜炎。',
     safety: '⚠️ ① 易诱发艰难梭菌相关性腹泻(CDI)；② 金葡菌红霉素耐药而克林霉素敏感时，务必查 **D 试验**排除诱导耐药！',
     references: ['NMPA 克林霉素说明书', 'Sanford Guide 热病(第54版)', 'IDSA MRSA 治疗指南']
+  },
+  {
+    id: 'roxithromycin',
+    name: '罗红霉素',
+    englishName: 'Roxithromycin',
+    pinyin: 'lhms luohongmeisu lld luolide 罗力得 严迪',
+    brands: ['罗力得 (赛诺菲原研)', '严迪 / 国产罗红霉素颗粒/干混悬剂 (50mg/袋)'],
+    category: 'macrolide',
+    isDomesticFeatured: true,
+    hasNicu: false,
+    defaultRoute: 'PO',
+    spectrum: ['肺炎支原体(敏感株，注意中国高耐药!)', '肺炎衣原体', '化脓性链球菌(青霉素过敏且药敏敏感)', '敏感金葡菌'],
+    calcRules: {
+      standard: {
+        basis: 'per_day',
+        minMgKg: 5,
+        maxMgKg: 10,
+        dosesPerDay: 2,
+        maxSingleMg: 150,
+        maxDailyMg: 300,
+        freqText: 'q12h 空腹口服 (5–10 mg/kg/日分 2 次，每日上限 300 mg)',
+        route: 'PO',
+        evidence: 'L1',
+        note: '胃肠耐受性优于红霉素，但与阿奇霉素对耐药肺炎支原体(MRMP)存在完全交叉耐药！'
+      }
+    },
+    formulations: [
+      { name: '国产罗红霉素颗粒 / 干混悬剂 (50 mg / 袋)', origin: '国产', spec: '50 mg / 袋', mgPerUnit: 50, unitLabel: '袋', tip: '务必餐前 15–30 分钟空腹服用！' },
+      { name: '罗力得 / 国产片/分散片 (150 mg / 片)', origin: '原研/国产', spec: '150 mg / 片', mgPerUnit: 150, unitLabel: '片' }
+    ],
+    evidenceDosing: {
+      l1: 'NMPA 罗力得/国产说明书：小儿按体重一日 5–10 mg/kg，分 2 次空腹口服（单次最大 150 mg，每日最大 300 mg）；体重 >40 kg 按成人 150 mg bid。',
+      l2: '《热病》未重点收录（欧洲及中国临床常用 14 元环大环内酯，国内支原体/肺链对其耐药率同样高达 70%–90%）。',
+      l3: '中国儿童 MPP 指南：若 48–72h 高热不退，切勿在罗红霉素与阿奇霉素之间互相替换，应直接切换【多西环素】！'
+    },
+    renal: [
+      { key: 'normal', label: '所有 eGFR 分级', level: 'safe', text: '主要经肝胆排泄，肾损通常无需调整（重度肝硬化减半量）' }
+    ],
+    administration: '必须**餐前空腹（饭前 15–30 min）**服用，进食后服用会显著降低生物利用度！',
+    safety: '⚠️ ① CYP3A4 抑制作用弱于红霉素/克拉霉素，但仍注意药物相互作用及 QTc 延长；② 肝功能严重受损患儿减量。',
+    references: ['NMPA 罗红霉素颗粒/分散片说明书', '国家抗微生物治疗指南(第3版)']
+  },
+  {
+    id: 'erythromycin-ethylsuccinate',
+    name: '琥乙红霉素',
+    englishName: 'Erythromycin Ethylsuccinate',
+    pinyin: 'hyhms huyihongmeisu ljs lijunsha 利君沙 琥珀酸乙酯红霉素',
+    brands: ['利君沙 (国产经典颗粒 100mg/125mg)', '国产琥乙红霉素颗粒 / 干混悬剂 (100mg/袋)'],
+    category: 'macrolide',
+    isDomesticFeatured: true,
+    hasNicu: false,
+    defaultRoute: 'PO',
+    spectrum: ['肺炎支原体(敏感株)', '百日咳鲍特菌(敏感株)', '沙眼衣原体', '空肠弯曲菌'],
+    ageRestrictions: [
+      { maxAgeDays: 28, level: 'danger', message: '🚨 新生儿 (<4周龄) 强警示：与红霉素一样显著增加婴儿肥厚性幽门狭窄 (IHPS) 风险！新生儿衣原体/百日咳首选【阿奇霉素】！' }
+    ],
+    calcRules: {
+      standard: {
+        basis: 'per_day',
+        minMgKg: 30,
+        maxMgKg: 50,
+        dosesPerDay: 3,
+        maxSingleMg: 500,
+        maxDailyMg: 2000,
+        freqText: 'q8h 或 q6h (按红霉素计 30–50 mg/kg/日分 3–4 次)',
+        route: 'PO',
+        evidence: 'L1',
+        note: '胃酸稳定性及口感均优于普通红霉素，可随餐服用；国内社区门诊经典国产儿科药'
+      }
+    },
+    formulations: [
+      { name: '利君沙 / 国产琥乙红霉素颗粒 (100 mg / 袋)', origin: '国产', spec: '按红霉素计 100 mg / 袋', mgPerUnit: 100, unitLabel: '袋' },
+      { name: '国产琥乙红霉素颗粒 (125 mg / 袋)', origin: '国产', spec: '按红霉素计 125 mg / 袋', mgPerUnit: 125, unitLabel: '袋' }
+    ],
+    evidenceDosing: {
+      l1: 'NMPA 利君沙/国产说明书：小儿按红霉素计一日 30–50 mg/kg，分 3–4 次口服（重症可酌增，上限 2 g/日）。',
+      l2: '《热病》Sanford Guide：红霉素酯类口服制剂，抗菌谱与红霉素完全一致，耐受性略好，但仍不及阿奇霉素便捷。',
+      l3: '中国临床提示：对国内高耐药肺炎支原体 (MRMP) 及肺炎链球菌同样耐药，高热不退勿反复延长疗程。'
+    },
+    renal: [
+      { key: 'normal', label: 'eGFR ≥ 10', level: 'safe', text: '主要经肝排泄，无需调整' },
+      { key: 'egfr_lt_10', label: 'eGFR < 10', level: 'caution', text: '减至 50%–75% 剂量' }
+    ],
+    administration: '食物不影响吸收，推荐**随餐或餐后服用**以减轻胃肠道痉挛与恶心。',
+    safety: '🚨 ① <4周龄新生儿警惕肥厚性幽门狭窄 (IHPS)；② 强效 CYP3A4 抑制剂（注意卡马西平、茶碱、他克莫司等相互作用）及 QTc 延长。',
+    references: ['NMPA 琥乙红霉素颗粒说明书（利君沙）', 'Sanford Guide 热病(第54版)']
+  },
+  {
+    id: 'miocamycin',
+    name: '乙酰麦迪霉素',
+    englishName: 'Miocamycin (Midecamycin Acetate)',
+    pinyin: 'yxmdms yixianmaidimeisu mok meioka 美欧卡 麦迪霉素',
+    brands: ['美欧卡 (日本明治原研 颗粒/干混悬剂)', '国产乙酰麦迪霉素颗粒 / 干混悬剂 (100mg/袋)'],
+    category: 'macrolide',
+    isDomesticFeatured: true,
+    hasNicu: false,
+    defaultRoute: 'PO',
+    spectrum: ['肺炎支原体(敏感株)', '肺炎衣原体', '化脓性链球菌(敏感株)', '百日咳(敏感株)'],
+    calcRules: {
+      standard: {
+        basis: 'per_day',
+        minMgKg: 30,
+        maxMgKg: 40,
+        dosesPerDay: 3,
+        maxSingleMg: 400,
+        maxDailyMg: 1200,
+        freqText: 'tid (30–40 mg/kg/日分 3–4 次口服，每日上限 1.2 g)',
+        route: 'PO',
+        evidence: 'L1',
+        note: '16 元环大环内酯类，胃肠道刺激、肝酶影响及 CYP3A4 相互作用均明显小于 14 元环红霉素！'
+      }
+    },
+    formulations: [
+      { name: '美欧卡 / 国产乙酰麦迪霉素颗粒 (100 mg / 袋)', origin: '原研/国产', spec: '100 mg / 袋', mgPerUnit: 100, unitLabel: '袋', tip: '甜橙/果味口感好，胃肠刺激轻' },
+      { name: '国产乙酰麦迪霉素干混悬剂 (100 mg / 袋)', origin: '国产', spec: '100 mg / 袋', mgPerUnit: 100, unitLabel: '袋' }
+    ],
+    evidenceDosing: {
+      l1: 'NMPA 说明书：小儿按体重一日 30–40 mg/kg，分 3–4 次口服（每日最大 1.2 g）；偶见说明书标 20–40 mg/kg/日。',
+      l2: '《热病》未收录（日系 16 元环大环内酯，国内儿科门诊因口感佳、胃肠反应极轻而常用）。',
+      l3: '耐药机制提醒：虽然 16 元环大环内酯对部分外排泵 (mefA) 耐药链球菌仍敏感，但中国肺炎支原体耐药（MRMP）主要为 **23S rRNA A2063G 靶位突变**，对 16 元环同样高度交叉耐药！'
+    },
+    renal: [
+      { key: 'normal', label: '所有 eGFR 分级', level: 'safe', text: '主要经肝胆代谢，肾功能不全通常无需调整' }
+    ],
+    administration: '空腹或餐后均可，口感较好，适合对红霉素/阿奇霉素胃肠刺激不耐受的敏感菌轻症患儿。',
+    safety: '⚠️ ① 对中国 23S rRNA 突变型耐药肺炎支原体 (MRMP) 同样耐药，48–72h 持续高热需及时换【多西环素】；② 肝功能不全患儿慎用。',
+    references: ['NMPA 乙酰麦迪霉素颗粒/干混悬剂说明书（美欧卡）', '国家抗微生物治疗指南(第3版)']
   }
 ];

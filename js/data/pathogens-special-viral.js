@@ -128,7 +128,7 @@ export const SPECIAL_AND_VIRAL_EXT = [
     firstLine: '【L2 热病 / ATS-IDSA】① **健康儿童孤立 NTM 颈部淋巴结炎**：首选**完整外科切除**（非切开引流，避免瘘管！）；无法切除时口服【克拉霉素】+ 利福平/乙胺丁醇；② **MAC 肺/播散感染**：【克拉霉素】或【阿奇霉素】+ 乙胺丁醇 + 利福平；③ **脓肿分枝杆菌**：需静脉【阿米卡星】+【亚胺培南】（或头孢西丁）+【克拉霉素】/【利奈唑胺】依药敏联合。',
     alternatives: '需根据菌种鉴定（慢生长 vs 快生长）及体外药敏制定长疗程多药联合方案。',
     pitfalls: '⚠️ 脓肿分枝杆菌常携带 erm(41) 诱导型大环内酯耐药基因，必须做 14 天延迟药敏读数；切勿对 NTM 颈淋巴结单纯切开排脓！',
-    drugIds: ['clarithromycin', 'azithromycin', 'amikacin', 'imipenem-cilastatin', 'linezolid'],
+    drugIds: ['clarithromycin', 'azithromycin', 'amikacin', 'cefoxitin', 'imipenem-cilastatin', 'linezolid'],
     references: ['ATS/ERS/ESCMID/IDSA NTM 肺病治疗指南(2020)', 'AAP Red Book (2024)']
   },
   {

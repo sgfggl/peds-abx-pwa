@@ -109,7 +109,7 @@ const CORE_PATHOGENS = [
     firstLine: '【L1 说明书 / L2 热病】① **非 ESBL 社区 UTI**：口服首选【头孢克肟】或【头孢地尼】；住院静脉【头孢曲松】或【头孢噻肟】；② **产 ESBL 重症/血流感染/PICU**：一线首选【美罗培南】。',
     alternatives: '产 ESBL 非重症/单纯尿路感染降阶梯：【哌拉西林他唑巴坦】、【头孢哌酮舒巴坦】、【阿米卡星】或药敏敏感的【TMP-SMX】。',
     pitfalls: '⚠️ 2 个月–2 岁发热伴无明显上感灶时务必查尿常规+尿培养排除 UTI！重症产 ESBL 菌血症即使药敏报三代头孢敏感也应首选碳青霉烯。',
-    drugIds: ['cefixime', 'ceftriaxone', 'cefotaxime', 'meropenem', 'piperacillin-tazobactam', 'cefoperazone-sulbactam', 'amikacin'],
+    drugIds: ['cefixime', 'ceftriaxone', 'cefotaxime', 'meropenem', 'ceftazidime-avibactam', 'faropenem', 'cefmetazole', 'latamoxef', 'piperacillin-tazobactam', 'cefoperazone-sulbactam', 'amikacin'],
     references: ['AAP 儿童泌尿道感染指南', 'IDSA 耐药革兰阴性菌指南(2024)', 'Sanford Guide 热病(第54版)']
   },
   {
@@ -123,7 +123,7 @@ const CORE_PATHOGENS = [
     firstLine: '【L1 说明书 / L2 热病】一线抗铜绿 β-内酰胺：【头孢吡肟】、【哌拉西林他唑巴坦】、【头孢他啶】或【美罗培南】（PICU 重症/高 MIC 建议 3h 延长输注）。',
     alternatives: '重症脓毒性休克初始双药联合覆盖：上述抗铜绿 β-内酰胺 +【阿米卡星】（或【左氧氟沙星】），药敏回报后尽早降阶梯为单药。',
     pitfalls: '🚨 铜绿对【头孢曲松、头孢噻肟、氨苄西林舒巴坦、阿莫西林克拉维酸钾、厄他培南】均天然耐药！',
-    drugIds: ['cefepime', 'piperacillin-tazobactam', 'ceftazidime', 'meropenem', 'amikacin', 'levofloxacin'],
+    drugIds: ['cefepime', 'piperacillin-tazobactam', 'ceftazidime', 'ceftazidime-avibactam', 'meropenem', 'amikacin', 'levofloxacin'],
     references: ['IDSA 粒缺伴发热与耐药G-菌指南(2024)', 'Sanford Guide 热病(第54版)']
   },
   {

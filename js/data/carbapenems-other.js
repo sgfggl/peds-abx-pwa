@@ -467,5 +467,59 @@ export const CARBAPENEMS_AND_OTHER = [
     administration: '静滴 30–60 min；口服吸收率 >90%，胃肠功能恢复即可早期口服序贯。',
     safety: '⚠️ 金属味、恶心、尿液呈深褐色（无害）；长疗程（>4周）注意可逆性周围神经病变或小脑共济失调。',
     references: ['NMPA 甲硝唑说明书', 'Neofax / Sanford Guide(第54版)']
+  },
+  {
+    id: 'faropenem',
+    name: '法罗培南',
+    englishName: 'Faropenem',
+    pinyin: 'flpn faluopeinan jd jundi 君迪 青霉烯',
+    brands: ['君迪 (日本玛路弘原研 颗粒/片)', '国产法罗培南钠颗粒 (50mg/100mg) / 片 (150mg)'],
+    category: 'carbapenem',
+    isDomesticFeatured: true,
+    hasNicu: false,
+    defaultRoute: 'PO',
+    spectrum: ['产ESBL肠杆菌(门诊口服UTI利器!)', '耐药肺炎链球菌(PRSP)', '产酶流感嗜血杆菌', 'MSSA', '厌氧菌'],
+    calcRules: {
+      standard: {
+        basis: 'per_dose',
+        minMgKg: 5,
+        maxMgKg: 5,
+        dosesPerDay: 3,
+        maxSingleMg: 200,
+        maxDailyMg: 600,
+        freqText: 'tid (常规 5 mg/kg tid = 15 mg/kg/日)',
+        route: 'PO',
+        evidence: 'L1',
+        note: '中国唯一常用的儿童口服青霉烯类！对 ESBL 肠杆菌高度稳定，门诊产 ESBL 尿路感染及耐药肺链中耳炎/鼻窦炎重要口服药'
+      },
+      severe: {
+        basis: 'per_dose',
+        minMgKg: 10,
+        maxMgKg: 10,
+        dosesPerDay: 3,
+        maxSingleMg: 300,
+        maxDailyMg: 900,
+        freqText: 'tid (重症/耐药肺链/产ESBL肾盂肾炎序贯 10 mg/kg tid，单次上限 300 mg)',
+        route: 'PO',
+        evidence: 'L1'
+      }
+    },
+    formulations: [
+      { name: '国产法罗培南钠颗粒 (50 mg / 袋)', origin: '国产', spec: '50 mg / 袋', mgPerUnit: 50, unitLabel: '袋', tip: '遇水易分解，建议即冲即服，切勿提前久泡' },
+      { name: '君迪 / 国产颗粒 (100 mg / 袋)', origin: '原研/国产', spec: '100 mg / 袋', mgPerUnit: 100, unitLabel: '袋' },
+      { name: '国产法罗培南钠片 (150 mg / 片)', origin: '国产', spec: '150 mg / 片', mgPerUnit: 150, unitLabel: '片' }
+    ],
+    evidenceDosing: {
+      l1: 'NMPA/日本 PMDA 说明书：小儿常规每次 5 mg/kg，每日 3 次口服（15 mg/kg/日）；重症或疗效欠佳可增至每次 10 mg/kg tid（单次上限 300 mg，每日最大 900 mg）。',
+      l2: '《热病》未重点收录（欧美未上市，中日儿科临床高频用于口服降阶梯治疗产 ESBL 尿路感染及顽固中耳炎）。',
+      l3: '抗菌管理 (AMS) 提醒：属于广谱口服青霉烯类，**切勿作为普通感冒或轻症初治一线滥用**，建议留作产 ESBL 肠杆菌口服序贯或常规阿莫西林/头孢治疗失败后的二线方案！'
+    },
+    renal: [
+      { key: 'normal', label: 'eGFR ≥ 30', level: 'safe', text: '常规 tid' },
+      { key: 'egfr_10_30', label: 'eGFR < 30', level: 'caution', text: '延长间隔至 q12h 或减量' }
+    ],
+    administration: '空腹或餐后均可（颗粒遇水久置不稳定，温水冲开后立即服下）；腹泻发生率较高（尤见于低龄婴幼儿）。',
+    safety: '⚠️ ① **对铜绿假单胞菌及 MRSA 无效**；② 常见不良反应为**腹泻/稀便**（尤其 <3岁幼儿及 10 mg/kg 高剂量时）；③ 不降低丙戊酸钠浓度（不同于美罗培南/厄他培南，但仍建议监测）。',
+    references: ['NMPA/PMDA 法罗培南钠颗粒说明书（君迪）', '日本儿童尿路感染/中耳炎指南']
   }
 ];
