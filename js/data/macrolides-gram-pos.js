@@ -508,5 +508,49 @@ export const MACROLIDES_AND_GRAM_POS = [
     administration: '空腹或餐后均可，口感较好，适合对红霉素/阿奇霉素胃肠刺激不耐受的敏感菌轻症患儿。',
     safety: '⚠️ ① 对中国 23S rRNA 突变型耐药肺炎支原体 (MRMP) 同样耐药，48–72h 持续高热需及时换【多西环素】；② 肝功能不全患儿慎用。',
     references: ['NMPA 乙酰麦迪霉素颗粒/干混悬剂说明书（美欧卡）', '国家抗微生物治疗指南(第3版)']
+  },
+  {
+    id: 'erythromycin-cyclocarbonate',
+    name: '环酯红霉素',
+    englishName: 'Erythromycin Cyclocarbonate',
+    pinyin: 'hzhms huanzhihongmeisu xsn 环酯红霉素干混悬剂',
+    brands: ['国产环酯红霉素干混悬剂 (125mg/袋，儿科主流)', '国产环酯红霉素片 (250mg/片)', 'Davercin (原研)'],
+    category: 'macrolide',
+    isDomesticFeatured: true,
+    hasNicu: false,
+    defaultRoute: 'PO',
+    spectrum: ['肺炎支原体(敏感株，注意中国高耐药!)', '肺炎衣原体', '化脓性链球菌(青霉素过敏且药敏敏感)', '敏感金葡菌'],
+    ageRestrictions: [
+      { maxAgeDays: 28, level: 'caution', message: '⚠️ 新生儿 (<4周龄) 慎用：属红霉素环碳酸酯衍生物，新生儿使用大环内酯需警惕肥厚性幽门狭窄 (IHPS) 风险（新生儿衣原体/百日咳优先选阿奇霉素）。' }
+    ],
+    calcRules: {
+      standard: {
+        basis: 'per_day',
+        minMgKg: 15,
+        maxMgKg: 30,
+        dosesPerDay: 2,
+        maxSingleMg: 500,
+        maxDailyMg: 1000,
+        freqText: 'q12h 餐前服用 (首剂 15 mg/kg，随后 7.5–15 mg/kg q12h；成人上限 500 mg q12h)',
+        route: 'PO',
+        evidence: 'L1',
+        note: '耐酸且肺组织浓度高于普通红霉素，胃肠刺激较轻；常规 15–30 mg/kg/日分 2 次'
+      }
+    },
+    formulations: [
+      { name: '国产环酯红霉素干混悬剂 (125 mg / 袋)', origin: '国产', spec: '125 mg / 袋', mgPerUnit: 125, unitLabel: '袋', tip: '餐前温水冲服，每日仅需服 2 次，儿科门诊依从性好' },
+      { name: '国产环酯红霉素片 (250 mg / 片)', origin: '国产', spec: '250 mg / 片', mgPerUnit: 250, unitLabel: '片' }
+    ],
+    evidenceDosing: {
+      l1: 'NMPA 环酯红霉素干混悬剂/片说明书：儿童按体重首剂 15 mg/kg，以后每 12 小时 7.5–15 mg/kg（即一日 15–30 mg/kg 分 2 次口服，每日上限 1 g）；一般疗程 5–10 天。',
+      l2: '《热病》未收录（波兰原研、中国儿科门诊高频使用的红霉素 11,12-环碳酸酯衍生物）。',
+      l3: '中国儿童 MPP 指南：属 14 元环大环内酯类，与阿奇霉素对 23S rRNA 突变耐药肺炎支原体 (MRMP) 存在完全交叉耐药，用药 48–72h 持续高热不退应及时切换【多西环素】！'
+    },
+    renal: [
+      { key: 'normal', label: '所有 eGFR 分级', level: 'safe', text: '主要经肝胆代谢排泄，肾功能不全通常无需调整（肝功能不全慎用）' }
+    ],
+    administration: '推荐**餐前空腹**服用（吸收最佳、血药及肺组织浓度更高）；胃肠不适明显时可改随餐。',
+    safety: '⚠️ ① 与阿奇霉素/红霉素高度交叉耐药（对 MRMP 同样无效）；② 肝功能损害患儿慎用并监测转氨酶；③ 注意 QTc 间期延长及 CYP3A4 药物相互作用。',
+    references: ['NMPA 环酯红霉素干混悬剂/片说明书', '国家抗微生物治疗指南(第3版)']
   }
 ];
