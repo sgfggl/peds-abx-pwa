@@ -1117,5 +1117,61 @@ export const CEPHALOSPORINS = [
     administration: '必须**餐后立即服用**（高脂饮食显著提高生物利用度）；避免与抑酸药/含铝镁抗酸剂同服。',
     safety: '🚨 ① **匹酯相关肉碱缺乏与低血糖风险**（严控疗程、进食差婴幼儿警惕低血糖惊厥）；② 既往严重**牛奶蛋白过敏**患儿慎用/禁用（部分制剂含酪蛋白酸钠辅料）！',
     references: ['NMPA 美爱克说明书', 'Sanford Guide 热病(第54版)', '日本儿童中耳炎/CAP 指南']
+  },
+  {
+    id: 'cefpodoxime',
+    name: '头孢泊肟酯 (头孢泊肟)',
+    englishName: 'Cefpodoxime Proxetil',
+    pinyin: 'tbbw tbbwz toubaobowo bn bona 博拿 班南',
+    brands: ['博拿 / 班南 (第一三共原研 50mg干混悬剂/100mg片)', '国产头孢泊肟酯干混悬剂/颗粒 (50mg/袋) · 片 (100mg)'],
+    category: 'cephalosporin',
+    isDomesticFeatured: true,
+    hasNicu: false,
+    defaultRoute: 'PO',
+    spectrum: ['肺炎链球菌(优于头孢克肟)', '产酶流感嗜血杆菌', '卡他莫拉菌', 'MSSA', '大肠埃希菌(UTI)'],
+    ageRestrictions: [
+      { maxAgeDays: 60, level: 'caution', message: '⚠️ <2 月龄婴儿安全性和有效性尚未确立（FDA 批准 ≥2 月龄）。' }
+    ],
+    calcRules: {
+      standard: {
+        basis: 'per_day',
+        minMgKg: 10,
+        maxMgKg: 10,
+        dosesPerDay: 2,
+        maxSingleMg: 200,
+        maxDailyMg: 400,
+        freqText: 'q12h 餐后口服 (热病/FDA 5 mg/kg q12h；国内说明书常规 3 mg/kg bid–tid)',
+        route: 'PO',
+        evidence: 'L2',
+        note: '兼顾呼吸道(AOM/鼻窦炎/CAP)与尿路感染(UTI)的全能口服三代头孢，且**不含匹酯基团**（无肉碱缺乏低血糖风险）！'
+      },
+      severe: {
+        basis: 'per_day',
+        minMgKg: 10,
+        maxMgKg: 13.5,
+        dosesPerDay: 2,
+        maxSingleMg: 200,
+        maxDailyMg: 400,
+        freqText: 'q12h 或 tid 餐后口服 (国内说明书重症最高 4.5 mg/kg tid，每日上限 400 mg)',
+        route: 'PO',
+        evidence: 'L1'
+      }
+    },
+    formulations: [
+      { name: '博拿 / 国产头孢泊肟酯干混悬剂·颗粒 (50 mg / 袋)', origin: '原研/国产', spec: '按头孢泊肟计 50 mg / 袋', mgPerUnit: 50, unitLabel: '袋', tip: '务必随餐/餐后服用提高吸收！' },
+      { name: '博拿 / 国产头孢泊肟酯片·分散片 (100 mg / 片)', origin: '原研/国产', spec: '按头孢泊肟计 100 mg / 片', mgPerUnit: 100, unitLabel: '片' }
+    ],
+    evidenceDosing: {
+      l1: 'NMPA 博拿/国产说明书：小儿常规每次 3 mg/kg，每日 2–3 次餐后口服；重症可增至每次 4.5 mg/kg，每日 3 次（FDA 说明书 ≥2月龄：10 mg/kg/日分 2 次 q12h，单次最大 200 mg，每日最大 400 mg）。',
+      l2: '《热病》Sanford Guide：10 mg/kg/日分 q12h（上限 400 mg/日），是 AAP 推荐的急性中耳炎、鼻窦炎及尿路感染青霉素非速发过敏重要口服替代药。',
+      l3: '优势对比：与头孢克肟相比，对肺炎链球菌及 MSSA 活性显著更强；与头孢卡品酯/头孢妥仑匹酯相比，**不含匹酯 (Pivoxil) 结构**，无低肉碱低血糖顾虑！'
+    },
+    renal: [
+      { key: 'normal', label: 'eGFR ≥ 30', level: 'safe', text: '常规 q12h' },
+      { key: 'egfr_10_30', label: 'eGFR < 30', level: 'caution', text: '延长间隔至 q24h（5 mg/kg q24h）' }
+    ],
+    administration: '必须**随餐或餐后服用**（食物显著增加酯前药吸收）；避免与抑酸药（奥美拉唑、法莫替丁）及含铝/镁抗酸剂同服（胃内 pH 升高大幅降低吸收，至少间隔 2 小时）。',
+    safety: '⚠️ ① 与头孢曲松/头孢噻肟/头孢吡肟共享 R1 侧链（对这些静脉三代头孢速发过敏者避免选用），但与阿莫西林 R1 侧链不同；② 对铜绿假单胞菌及厌氧菌无效。',
+    references: ['NMPA/FDA 头孢泊肟酯说明书（博拿）', 'Sanford Guide 热病(第54版)', 'AAP 急性中耳炎与尿路感染指南']
   }
 ];

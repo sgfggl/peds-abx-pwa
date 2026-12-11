@@ -81,7 +81,7 @@ const CORE_PATHOGENS = [
     firstLine: '【L1 说明书 / L2 热病】中国产 β-内酰胺酶株比例高达 50%–70%，口服首选【阿莫西林克拉维酸钾 (7:1)】；住院静脉首选【头孢曲松】、【头孢噻肟】或【氨苄西林舒巴坦】。',
     alternatives: '口服替代：【头孢呋辛酯】、【头孢丙烯】、【头孢地尼】或【头孢克肟】。',
     pitfalls: '⚠️ 因国内产酶率高，若急性中耳炎合并化脓性结膜炎（提示流感嗜血杆菌高度可能）或单用阿莫西林 48–72h 无效，应直接升级为阿莫西林克拉维酸钾！',
-    drugIds: ['amox-clav', 'ceftriaxone', 'cefotaxime', 'cefuroxime', 'cefprozil', 'cefdinir', 'ampicillin-sulbactam'],
+    drugIds: ['amox-clav', 'ceftriaxone', 'cefotaxime', 'cefuroxime', 'cefprozil', 'cefdinir', 'cefpodoxime', 'ampicillin-sulbactam'],
     references: ['AAP 急性中耳炎与鼻窦炎指南', 'Sanford Guide 热病(第54版)']
   },
   {
@@ -109,7 +109,7 @@ const CORE_PATHOGENS = [
     firstLine: '【L1 说明书 / L2 热病】① **非 ESBL 社区 UTI**：口服首选【头孢克肟】或【头孢地尼】；住院静脉【头孢曲松】或【头孢噻肟】；② **产 ESBL 重症/血流感染/PICU**：一线首选【美罗培南】。',
     alternatives: '产 ESBL 非重症/单纯尿路感染降阶梯：【哌拉西林他唑巴坦】、【头孢哌酮舒巴坦】、【阿米卡星】或药敏敏感的【TMP-SMX】。',
     pitfalls: '⚠️ 2 个月–2 岁发热伴无明显上感灶时务必查尿常规+尿培养排除 UTI！重症产 ESBL 菌血症即使药敏报三代头孢敏感也应首选碳青霉烯。',
-    drugIds: ['cefixime', 'ceftriaxone', 'cefotaxime', 'meropenem', 'ceftazidime-avibactam', 'faropenem', 'cefmetazole', 'latamoxef', 'piperacillin-tazobactam', 'cefoperazone-sulbactam', 'amikacin'],
+    drugIds: ['cefixime', 'cefpodoxime', 'ceftriaxone', 'cefotaxime', 'meropenem', 'ceftazidime-avibactam', 'faropenem', 'cefmetazole', 'latamoxef', 'piperacillin-tazobactam', 'cefoperazone-sulbactam', 'amikacin'],
     references: ['AAP 儿童泌尿道感染指南', 'IDSA 耐药革兰阴性菌指南(2024)', 'Sanford Guide 热病(第54版)']
   },
   {
