@@ -1,14 +1,19 @@
+import { BACTERIA_EXT } from './pathogens-bacteria-ext.js';
+import { SPECIAL_AND_VIRAL_EXT } from './pathogens-special-viral.js';
+
 export const PATHOGEN_CATEGORIES = [
   { id: 'all', label: '全部病原体' },
-  { id: 'atypical', label: '支原体/非典型' },
+  { id: 'atypical', label: '支原体/特殊病原体' },
   { id: 'gram_pos', label: '革兰阳性菌' },
   { id: 'gram_neg', label: '革兰阴性菌' },
-  { id: 'nicu', label: '新生儿/NICU' },
+  { id: 'nicu', label: 'NICU新生儿' },
   { id: 'fungal', label: '真菌' },
-  { id: 'viral', label: '病毒' }
+  { id: 'parasite', label: '寄生虫' },
+  { id: 'dna_viral', label: 'DNA病毒' },
+  { id: 'rna_viral', label: 'RNA病毒' }
 ];
 
-export const PATHOGENS = [
+const CORE_PATHOGENS = [
   {
     id: 'mrmp',
     name: '肺炎支原体 (含中国高发大环内酯耐药 MRMP)',
@@ -193,10 +198,10 @@ export const PATHOGENS = [
   },
   {
     id: 'influenza',
-    name: '甲型 / 乙型流感病毒 (Influenza A / B)',
+    name: '甲型 / 乙型流感病毒 (H1N1 / H3N2 / 乙流)',
     englishName: 'Influenza A & B Virus',
-    keywords: 'liugan jialiu yiliu 流感 甲流 乙流 奥司他韦 玛巴洛沙韦',
-    category: 'viral',
+    keywords: 'liugan jialiu yiliu h1n1 h3n2 h5n1 h7n9 流感 甲流 乙流 丙流 奥司他韦 玛巴洛沙韦',
+    category: 'rna_viral',
     urgency: 'caution',
     sites: '急性发热呼吸道感染、流感相关性肺炎、坏死性脑病 (ANE)',
     firstLine: '【L1 说明书 / L3 指南】① **全年龄段儿童（含 <5 岁、新生儿及重症住院）一线首选【奥司他韦】**（发病 48h 内启动最佳，重症超 48h 仍应立即用）；② **≥5 岁门诊单纯性流感**可选单剂口服【玛巴洛沙韦】。',
@@ -207,10 +212,10 @@ export const PATHOGENS = [
   },
   {
     id: 'hsv-cmv',
-    name: '单纯疱疹病毒 (HSV) / 巨细胞病毒 (CMV)',
-    englishName: 'Herpes Simplex Virus (HSV) & Cytomegalovirus (CMV)',
-    keywords: 'hsv cmv paozhen juxibao 单纯疱疹 病毒性脑炎 巨细胞病毒 阿昔洛韦 更昔洛韦',
-    category: 'viral',
+    name: '单纯疱疹病毒 (HSV-1/2) / 巨细胞病毒 (CMV / HHV-5)',
+    englishName: 'Herpes Simplex Virus (HSV-1/2) & Cytomegalovirus (CMV / HHV-5)',
+    keywords: 'hsv cmv hhv1 hhv2 hhv5 paozhen juxibao 单纯疱疹 疱疹病毒1型 疱疹病毒2型 疱疹病毒5型 病毒性脑炎 巨细胞病毒 阿昔洛韦 更昔洛韦',
+    category: 'dna_viral',
     urgency: 'danger',
     sites: 'HSV 脑炎、新生儿播散性 HSV 感染、先天性有症状 CMV 感染、免疫抑制 CMV 肺炎',
     firstLine: '【L2 热病 / L3 指南】① **HSV 脑炎 / 新生儿 HSV**：立即经验性静滴高剂量【阿昔洛韦】（新生儿 20 mg/kg q8h；3月–12岁 15–20 mg/kg q8h × 14–21天）；② **有症状先天性/重症 CMV**：首选【更昔洛韦】（新生儿 6 mg/kg q12h；儿童 5 mg/kg q12h）。',
@@ -219,4 +224,10 @@ export const PATHOGENS = [
     drugIds: ['acyclovir', 'ganciclovir'],
     references: ['AAP Red Book (2024)', '中国新生儿先天性巨细胞病毒感染诊治专家共识']
   }
+];
+
+export const PATHOGENS = [
+  ...CORE_PATHOGENS,
+  ...BACTERIA_EXT,
+  ...SPECIAL_AND_VIRAL_EXT
 ];

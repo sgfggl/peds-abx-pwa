@@ -1,4 +1,4 @@
-const CACHE_NAME = 'peds-abx-pwa-v1.0.0';
+const CACHE_NAME = 'peds-abx-pwa-v1.1.0';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -15,6 +15,8 @@ const CORE_ASSETS = [
   './js/data/macrolides-gram-pos.js',
   './js/data/antifungals-antivirals.js',
   './js/data/pathogens.js',
+  './js/data/pathogens-bacteria-ext.js',
+  './js/data/pathogens-special-viral.js',
   './js/data/clinical-tools.js'
 ];
 
