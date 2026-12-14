@@ -133,8 +133,8 @@ function updateHeader() {
     els.headerSubtitle.textContent = drug ? drug.englishName : '';
   } else {
     els.btnBack.classList.add('hidden');
-    els.headerTitle.textContent = '儿童抗感染速查';
-    els.headerSubtitle.textContent = '说明书 · 热病 · 指南共识 · 精准算量';
+    els.headerTitle.textContent = '儿童病原体与抗感染用药参考查询软件';
+    els.headerSubtitle.textContent = 'V1.0 · 说明书 · 热病 · 指南共识 · 精准算量';
   }
   els.navItems.forEach((btn) => {
     btn.classList.toggle('active', !state.selectedDrugId && btn.dataset.tab === state.tab);
@@ -1172,6 +1172,12 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   });
 }
+
+// Support deep-link URL params for direct sharing & screenshot verification
+const urlParams = new URLSearchParams(window.location.search);
+if (urlParams.get('tab')) state.tab = urlParams.get('tab');
+if (urlParams.get('tool')) state.toolTab = urlParams.get('tool');
+if (urlParams.get('drug')) state.selectedDrugId = urlParams.get('drug');
 
 applyTheme();
 render();
